@@ -132,6 +132,4 @@ Notes and limitations
 Acknowledgements and attribution
 The source notebook credits Vandana Pandey, with other contributors Srishti Srivastava and Aman Aggarwal, and includes an IBM Corporation copyright notice. Preserve applicable original attributions and notices when reusing or adapting the source material.
 
-Dataset: Aircraft Damage Dataset linked above. The source notebook states CC BY 4.0; consult the dataset page for the applicable attribution details.
-GitHub repository description
-Aircraft surface-damage classification using transfer learning with VGG16, combined with image captioning and prompt-guided descriptions using the pretrained BLIP model.
+
