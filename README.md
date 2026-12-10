@@ -1,5 +1,5 @@
 Aircraft Damage Classification and Image Captioning
-A computer-vision project that combines aircraft surface-damage classification using VGG16 with image captioning using the pretrained BLIP vision-language model.
+ A computer-vision project that combines aircraft surface-damage classification using VGG16 with image captioning using the pretrained BLIP vision-language model.
 Project overview
 The project has two connected but distinct components:
 1. Damage classification — VGG16: A convolutional neural network based on ImageNet-pretrained VGG16 classifies aircraft images into two dataset categories: dent and crack.
